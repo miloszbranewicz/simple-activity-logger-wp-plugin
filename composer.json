@@ -1,0 +1,18 @@
+{   "version": "1.0.0",
+    "name": "mbran/simple-activity-logger",
+    "type": "wordpress-plugin",
+    "autoload": {
+        "psr-4": {
+            "Mbran\\SimpleActivityLogger\\": "src/"
+        }
+    },
+    "php": "^8.1",
+    "scripts": {
+        "lint": "./vendor/bin/phpcs --standard=PSR12 ./src",
+        "fix": "./vendor/bin/phpcbf --standard=PSR12 ./src"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "3.*",
+        "friendsofphp/php-cs-fixer": "^3.88"
+    }
+}
